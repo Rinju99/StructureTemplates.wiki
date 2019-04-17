@@ -1,2 +1,8 @@
-StructureTemplate module allows creating a structure that can be used multiple times for quick building.
+StructureTemplate module allows creating the structure that can be used multiple times for quick building.
+
+Make sure that the > "Structure Templates" is active w
+Steps:
+
+
+
 
