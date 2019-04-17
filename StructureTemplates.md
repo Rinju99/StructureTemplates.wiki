@@ -1,6 +1,5 @@
 StructureTemplate module allows creating the structure that can be used multiple times for quick building.
 
-Make sure that the "Structure Templates" is activated while creating a new game.
 
 **Steps**
 
