@@ -4,6 +4,6 @@
 ***
 
 # Test Plan
-* [Templates]()
+* [Templates](https://github.com/Rinju99/StructureTemplates/wiki/StructureTemplates)
 * [Dungeon]()
 * [Wall remover]()
