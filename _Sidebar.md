@@ -5,5 +5,5 @@
 
 # Test Plan
 * [Templates](https://github.com/Rinju99/StructureTemplates/wiki/Templates)
-* [Dungeon](https://github.com/Rinju99/StructureTemplates/wiki/underground)
+* [Dungeon](https://github.com/Rinju99/StructureTemplates/wiki/Underground)
 * [Wall Replacer](https://github.com/Rinju99/StructureTemplates/wiki/Wall-replacer)
