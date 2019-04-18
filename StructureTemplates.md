@@ -17,7 +17,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 8. Get back to the game and this time select 'Create Structure Spawner' which will spawn the structure.
 **verify**: you will see the following icon
 <br/><br/>
-9. Place the structure wherever needed.
+9. Place the structure wherever needed. This makes building quicker!
 
 
 
