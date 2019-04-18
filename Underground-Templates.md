@@ -1,1 +1,1 @@
-You can make an underground template for quicker underground building. In order to make such template, you need to place the structure underground while editing it. 
+You can make an underground template for quicker underground building. In order to make such template, you need to place the structure underground while editing it.
