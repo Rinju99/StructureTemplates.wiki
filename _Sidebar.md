@@ -1,5 +1,5 @@
 ## Wiki
-* [Home]()
+* [Home](https://github.com/Rinju99/StructureTemplates/wiki)
 
 ***
 
