@@ -4,6 +4,6 @@
 ***
 
 # Test Plan
-* [Templates](https://github.com/Rinju99/StructureTemplates/wiki/Template)
+* [Templates](https://github.com/Rinju99/StructureTemplates/wiki/Templates)
 * [Dungeon](https://github.com/Rinju99/StructureTemplates/wiki/Dungeon)
 * [Wall Replacer](https://github.com/Rinju99/StructureTemplates/wiki/Wall-replacer)
