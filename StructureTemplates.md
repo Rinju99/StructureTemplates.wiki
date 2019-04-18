@@ -5,8 +5,19 @@ StructureTemplate module allows creating the structure that can be used multiple
 
 1.create a new word with 'StructureTemplate' module enabled.<br/><br/>
 2. Press 'f1' and execute the command 'give Structuretemplateitem' in order to get the template.<br/><br/>
-3. Now, items (Icon: ![with T icon](assets/textures/StructureTemplateOrigin.png))
-
+3. Now, Place the template anywhere on the ground and that will be the origin.<br/>
+ **verify**: A white block with a black T (Icon: T ) will appear on the ground 
+4. press 'E' pointing at the template which gives different options.<br/>
+<br/>
+5. Choose 'Record blocks' from the menu and you can start building the desired structure.<br/>
+**verify**: an outline will appear around the blocks of the structure template.<br/><br/>
+6. Once the desired structure is built, press 'E' pointing at the origin again and click on 'Select>copytoclickboard' <br/><br/>
+7. Open notepad and paste the code and save the code to prefab of StructureTemplates module.(module>asset>prefab).<br/>
+<br/>
+8. Get back to the game and this time select 'Create Structure Spawner' which will spawn the structure.
+**verify**: you will see the following icon
+<br/><br/>
+9. Place the structure wherever needed.
 
 
 
