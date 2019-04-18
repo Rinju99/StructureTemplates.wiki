@@ -14,10 +14,14 @@ StructureTemplate module allows creating the structure that can be used multiple
 5. Choose 'Record block addition' from the menu and you can start building the desired structure.<br/>
 **verify**: an outline will appear around the blocks of the structure template.<br/><br/>
 6. Once the desired structure is built, press 'E' pointing at the origin again and click on 'Select>copytoclickboard' <br/><br/>
+![image](https://user-images.githubusercontent.com/47399602/56329840-1ab4aa80-614b-11e9-87f0-06558ace04d3.png)
 7. Open notepad and paste the code and save the code to prefab of StructureTemplates module. (module>asset>prefab).<br/>
 <br/>
+![image](https://user-images.githubusercontent.com/47399602/56329833-15eff680-614b-11e9-9b14-e4059178dcc8.png)
+
 8. Get back to the game and this time select 'Create Structure Spawner' which will spawn the structure.
 **verify**: you will see the following icon
+![image](https://user-images.githubusercontent.com/47399602/56329826-0c668e80-614b-11e9-9f7c-a8c251e2041d.png)
 <br/><br/>
 9. Place the structure wherever needed. This makes building quicker!
 
