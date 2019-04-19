@@ -1,8 +1,10 @@
-StructureTemplate module allows creating the structure that can be used multiple times for quick building.
-<br/><br/>
+# About
+StructureTemplate module allows creating the structure that can be used multiple times for quick building.The structure templates can either be obtained as item ingame and just be used for quicker building.
 
-**Steps**
-<br/>
+
+
+## Steps
+
 
 1.create a new word with `StructureTemplate `module enabled.<br/><br/>
 2. Press `f1` and execute the command 'give structuretemplateitem' in order to get the template.<br/><br/>
@@ -18,7 +20,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 ![image](https://user-images.githubusercontent.com/47399602/56329840-1ab4aa80-614b-11e9-87f0-06558ace04d3.png)
 7. Open notepad and paste the code and save the code to prefab of StructureTemplates module. (module>asset>prefab).
 <br/><br/>
-8. Get back to the game and this time select `Create Structure Spawner` which will spawn the structure.<br/>
+8. Get back to the game and this time select `Create Structure Spawner` which will spawn the structure.<br/><br/>
 **verify**: you will see the following icon
 ![image](https://user-images.githubusercontent.com/47399602/56329826-0c668e80-614b-11e9-9f7c-a8c251e2041d.png)
 <br/><br/>
