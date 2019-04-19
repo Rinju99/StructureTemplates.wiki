@@ -15,7 +15,9 @@ Right click with the given tool will give you various item options.
 ![image](https://user-images.githubusercontent.com/47399602/56404814-7146e500-622e-11e9-81a8-fd4b1b746e92.png)
 
 ### Blocks
-Blocks option gives you a number cube made up of various materials and various color, flowers, leaves, door as well as all other materials that Terasology is made up of. you can get those cubes and make your structure colorful and of variety.
+Blocks option gives you a number cube made up of various materials like cubes, flowers, leaves, door as well as all other materials that Terasology is made up of. You can get those cubes and make your structure colorful and of variety.<br/>
+In order to get the desired item, select the item by `left click` and press `get item` and `close` the window
+
 ***
 ![image](https://user-images.githubusercontent.com/47399602/56406015-dc93b580-6234-11e9-9d74-be09242a9c6f.png)
 
