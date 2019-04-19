@@ -16,6 +16,7 @@ Right click with the given tool will give you various item options.
 
 ### Blocks
 Blocks option gives you a number cube made up of various materials and various color, flowers, leaves, door as well as all other materials that Terasology is made up of. you can get those cubes and make your structure colorful and of variety.
+***
 ![image](https://user-images.githubusercontent.com/47399602/56406015-dc93b580-6234-11e9-9d74-be09242a9c6f.png)
 
 ### Structure Template Tools
@@ -23,9 +24,10 @@ Structure Template tools have many template tools that can be accessed directly 
 
 ### StructureTemplateOrigin
 This tool is the same as the [Templates](https://github.com/Rinju99/StructureTemplates/wiki/Templates). This tool gives an origin for the structure template 
+***
 ![imagee](https://user-images.githubusercontent.com/47399602/56406017-df8ea600-6234-11e9-9309-6d89b582bc78.png)
 ### StructureTemplateGenerator
-It generates multiple `origins` for the structure template as opposed to structure template origin which gives only one origin
+It generates multiple `origins` for the structure template as opposed to `structure template origin` which gives only one origin
 ### StructurePlaceholder
 ### Wall Replacer
 
