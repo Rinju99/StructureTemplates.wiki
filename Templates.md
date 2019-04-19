@@ -4,7 +4,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 
 
 ## Setups
-1.create a new word with `StructureTemplate `module enabled.<br/><br/>
+1.create a new word with `StructureTemplate` module enabled.<br/><br/>
 2. Press `f1` and execute the command 'give structuretemplateitem' in order to get the template.<br/><br/>
 3. Now, Place the template anywhere on the ground by right-clicking. The will be called `the origin`.<br/>
  **verify**: A white block with a black T (icon: **T** ) will appear on the ground <br/> <br/>
