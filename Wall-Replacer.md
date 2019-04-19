@@ -1,5 +1,5 @@
 # About 
-Wall Replacer is an item from the toolbox. It allows you to replace a wall with another block including air. If you have the option "Recond block addition" active then those changes will be automatically recorded too. Independent if you add actual blocks or air.
+Wall Replacer is a tool from the toolbox. It allows you to replace a wall with another block including air. If you have the option "Recond block addition" active then those changes will be automatically recorded too. Independent if you add actual blocks or air.
 
 ##  Setup
  Same as [Toolbox](https://github.com/Rinju99/StructureTemplates/wiki/ToolBox)
