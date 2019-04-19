@@ -29,7 +29,7 @@ This tool is the same as the [Templates](https://github.com/Rinju99/StructureTem
 ### StructureTemplateGenerator
 It generates multiple `origins` for the structure template as opposed to `structure template origin` which gives only one origin
 ### StructurePlaceholder
-### Wall Replacer
+### [Wall Replacer](https://github.com/Rinju99/StructureTemplates/wiki/Wall-replacer)
 
 
 
