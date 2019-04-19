@@ -1,4 +1,4 @@
-You can make an underground template for quicker underground building. In order to make such a template, you need to place the structure underground while editing it. You need to activate `Record Block Removal`. With this option active, any block removal you do will count result in the new air block being added to the template. Any block placement will result in the air block being removed from the structure template.
+You can make an underground template for quicker underground building. In order to make such a template, you need to place the structure underground while editing it and activate `Record Block Removal`. With this option active, any block removal you do will count result in the new air block being added to the template. Any block placement will result in the air block being removed from the structure template.
 <br/><br/>
 
 **Setups**
