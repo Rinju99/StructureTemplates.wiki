@@ -12,7 +12,7 @@ Wall Replacer is a tool from the toolbox. It allows you to replace a wall with a
 4. You will receive a green tool<br/><br>
 ![image](https://user-images.githubusercontent.com/47399602/56460729-11a32380-636d-11e9-90c3-2def93b0c664.png)
 <br>
-5. Right click on wall and you will have 3 options: Wall, Air_infront_of_wall, Wall_With_border. <br/><br/>
+5. Right click on wall and you will have 3 options: `Wall`, `Air_infront_of_wall`, `Wall_With_border`. <br/><br/>
 
 ![image](https://user-images.githubusercontent.com/47399602/56460726-0cde6f80-636d-11e9-9f34-8ba010f0fabe.png) <br/><br/>
 
@@ -20,9 +20,9 @@ Wall Replacer is a tool from the toolbox. It allows you to replace a wall with a
 This replaces the wall with a given type of wall material selected from `with` button. It has a large number of materials.
 <br/>
 1. Right-click with the `wall replacer` tool on hand.
-2. select wall from `replace `button.
-3. select any core material which will replace the material of the given wall.
-4. click replace once you select the desired material and the change will be applied to the wall <br/>
+2. select wall from the drop-down menu `replace`.
+3. select any core material from `with` menu which will replace the material of the given wall.
+4. click `replace wall` once you select the desired material and the change will be applied to the wall <br/>
 **Verify**: the wall will be replaced with another material.<br/>
 <br/><br/>
 
@@ -40,7 +40,7 @@ This replaces the air in front of the wall with the chosen material. It forms th
 It replaces the given wall with wall material as well as adds an extra border to the wall. The green border below show the outline of the wall that is going to form later <br/>
 ![image](https://user-images.githubusercontent.com/47399602/56460893-8d9e6b00-636f-11e9-8c8d-cd4cc2b73c60.png) <br/><br/>
 ### steps
-1. Select `Wall_With_border` from Replace button 
+1. Select `Wall_With_border` from `Replace` drop-down menu. 
 2. choose any desired wall material from `with` button
 3. click `Replace wall` once you are done making choices.
 4. The wall will be replaced with the selected item adding an extra border to the wall<br/>
