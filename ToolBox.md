@@ -3,8 +3,8 @@ The ToolBox has many items that are useful for the creation of different structu
 <br/>
 
 ## Setup
-1. Created a world with `structure template` activated <br/><br/>
-2. Press `F1` and type `give toolbox` in the command prompt.<br/><br/>
+1. Created a world with `structure template` activated <br/>
+2. Press `F1` and type `give toolbox` in the command prompt.<br/>
 3. You will receive following red tool.<br/> <br/>
 ![image](https://user-images.githubusercontent.com/47399602/56404811-6b510400-622e-11e9-9880-b2c8cf4a8680.png)
 <br/>
@@ -30,8 +30,8 @@ This tool is the same as the [Templates](https://github.com/Rinju99/StructureTem
 ![imagee](https://user-images.githubusercontent.com/47399602/56406017-df8ea600-6234-11e9-9309-6d89b582bc78.png)
 ## 2.StructureTemplateGenerator
 It generates multiple `origins` for the structure template as opposed to `structure template origin` which gives only one origin
-## 3. StructurePlaceholder
-### 4. [Wall Replacer](https://github.com/Rinju99/StructureTemplates/wiki/Wall-replacer)
 
+### 3. [Wall Replacer](https://github.com/Rinju99/StructureTemplates/wiki/Wall-replacer)
+### 4. StructurePlaceholder
 
 
