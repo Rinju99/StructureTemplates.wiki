@@ -27,7 +27,7 @@ This replaces the wall with a given type of wall material selected from `with` b
 <br/><br/>
 
 ## 2. Replace: Air_infront_of_wall
-This replaces the air in front of the wall with the chosen material. It forms the same shape of the wall in front of the targeted wall.<br/>
+This replaces the air in front of the wall with the chosen material. It forms the same shape of the wall in front of the targeted wall.<br/><br/>
 ![image](https://user-images.githubusercontent.com/47399602/56460897-93944c00-636f-11e9-8523-ef3c71003647.png)
 <br/><br/>
 ### Steps
