@@ -35,7 +35,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 3. Disable `Record block addition`. <br/>
 4. Click on `Create Structure Spawner` which will spawn the structure.<br/>
 **verify**: user will receive a white rectangle with a script on it.<br/>
-5. place template wherever necessary by right-clicking.
+5. place template wherever necessary by right-clicking.<br/>
 **Verify:** a whole structure will form by just one right click.
 
 
