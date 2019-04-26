@@ -26,7 +26,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 3. Once the desired structure is built, press `E` pointing at the origin again. <br/>
 5. click on `Select>copytoclickboard` to copy `jason` file. <br/>
 4. Open the notepad, paste it and save at the prefab.<br/> 
-(`path:` modules>StructureTemplate>asset>prefab).
+(**path:** modules>StructureTemplate>asset>prefab).
 <br/><br/>
 
 ## part 5: User is able to Create the Structure Spawner
