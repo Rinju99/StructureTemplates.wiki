@@ -6,7 +6,8 @@ You can make an underground template for quicker underground building. In order 
 ***
 
 
-## Part 1: User can open the Underground Structure Template Menu
+## Part 1: Underground Structure Template
+The user receives a template for faster underground building from StructureTemplate.
 1. Create a new world with `Structure Templates` activated. <br/>
 2. Press `f1` to open the command prompt
 3. type `give structuretemplateitem` in the command line.
@@ -23,11 +24,11 @@ You can make an underground template for quicker underground building. In order 
 1. Click `E` while pointing to the `origin`.<br/>
 2. Select `Record Block Removal`.<br/>
 3. Start removing blocks by right click. <br>
-2. As you remove blocks, the air blocks are added to the template <br>
+4. As you remove blocks, the air blocks are added to the template <br>
 **Verify**: You can see a structure being formed surrounded by a white line.<br/>
-3. Once you are happy with your structure, go to `origin` and open `menu`.<br/>
+5. Once you are happy with your structure, go to `origin` and open `menu`.<br/>
 6. Select `Copy->clipboard`, paste it and save the `json` code in the `prefab` of the mod.<br/>
 7. go back to the game and select `Create Structure Spawner`.<br/>
 **Verify:** user receives a white tool.<br/>
-8. press `esc`to exit from the menu. <br/>
+8. press `esc` to exit from the menu. <br/>
 9. right click to place the structure to create the underground.
