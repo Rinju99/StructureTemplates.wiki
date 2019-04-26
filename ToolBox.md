@@ -16,13 +16,14 @@ The ToolBox has many items that are useful for the creation of different structu
 ## Part 2: Blocks can be found in the toolbox.
 1. Right-click while having a red tool in your hand.
 2. Open the `blocks` drop-down menu. <br/>
-**verify:** the menu is full of various block materials.<br/>
+**verify:** the menu is full of various block materials.
 3. Select any block-material you want from the menu.
 4. click `Get Item` to retrieve it.
 **verify:** you can hear a splash sound.
 5. press `close` button to exit from the tool menu.
 6. Scroll the mouse to get the material .<br>
 **Verify:** You will see the chosen material in the menu.
+7. Click right to place the chosen material on the ground.
 
 
 
