@@ -13,7 +13,7 @@ The ToolBox has many items that are useful for the creation of different structu
 5. press `esc` to exit out of toolbox.
 
 
-## Part 2: Blocks can be found in the toolbox.
+## Part 2: Blocks can be accessed through the toolbox.
 1. Right-click while having a red tool in your hand.
 2. Open the `blocks` drop-down menu. <br/>
 **verify:** the menu is full of various block materials.
