@@ -7,7 +7,7 @@ You can make an underground template for quicker underground building. In order 
 
 
 ## Part 1: Underground Structure Template
-The user receives a template for faster underground building from StructureTemplate.
+The user could access a template from StructureTemplate for faster underground building.
 1. Create a new world with `Structure Templates` activated. <br/>
 2. Press `f1` to open the command prompt
 3. type `give structuretemplateitem` in the command line.
