@@ -9,17 +9,13 @@ StructureTemplate module allows creating the structure that can be used multiple
 2. Press `f1` to open the in-game command prompt. <br/>
 3. Type give `structuretemplateitem` in the command prompt.<br/>
 4. User will receive a template <br/>
-**verify:** users receives a white rectangle tool with a bold **T**.<br/>
+**verify:** user receives a white rectangle tool with a bold **T**.<br/>
 5. Click right to place the template on the ground.<br/>
- **verify**: them template will be placed on the ground <br/>
-6. The template will be called `origin` for structure. <br/>
-
-## part 2: User is able to get template menu.
-1. Complete `part 1` first. <br/>
-2. press `E` while pointing at the `origin`. <br/>
-3. various options will appear. <br/>
+ **verify**: template will be placed on the ground & it will be the `origin` of template. <br/>
+7.  press `E` while pointing at the `origin`. <br/>
 **verify:** (similar options to the image above in about section appears)<br/>
 4. press `Esc` to exit.<br/>
+
 
 ## Part 4: User is able to create a Structure Template (json file)
 1. Press `E` while pointing at the `origin`. <br/>
