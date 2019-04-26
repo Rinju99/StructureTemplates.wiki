@@ -3,7 +3,7 @@ The ToolBox has many items that are useful for the creation of different structu
 ***
 ![image](https://user-images.githubusercontent.com/47399602/56404814-7146e500-622e-11e9-81a8-fd4b1b746e92.png)
 ***
-## part 1: User can get a Toolbox full of useful tools
+## part 1: User can access useful tools from Toolbox
 1. Created a new world with `structure template` activated. <br/>
 2. Press `F1` to open the in-game command prompt.<br/>
 3. Type `give toolbox` in the command line.<br/>
