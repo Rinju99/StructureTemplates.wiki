@@ -13,7 +13,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 5. Click right to place the template on the ground.<br/>
  **verify**: template will be placed on the ground & it will be the `origin` of template. <br/>
 7.  press `E` while pointing at the `origin`. <br/>
-**verify:** (similar options to the image above in about section appears)<br/>
+**verify:** (options similar to the image above in about section appears)<br/>
 4. press `Esc` to exit.<br/>
 
 
