@@ -38,7 +38,16 @@ StructureTemplate module allows creating the structure that can be used multiple
 5. place template wherever necessary by right-clicking.<br/>
 **Verify:** a whole structure will form by just one right click.
 
-
+## part 4: User able to record both the removal and addition of blocks
+1. after placing the structure template on the ground, press `E`
+2. check the `record block removal` and `record block addition`
+3. press `ESC` to exit and start building the desired structure.
+4. remove unintended blocks.
+5. press `E` once you are done creating the template.
+6. copy the script and save it to the prefab
+7. go back to the game and choose `create structure spawner` <br/>
+**Verify:** you will see a white template in your item list.<br/>
+8. The template will have the final version of the created structure.
 
 
 
