@@ -38,7 +38,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 5. place template wherever necessary by right-clicking.<br/>
 **Verify:** a whole structure will form by just one right click.
 
-## part 4: User able to record both the removal and addition of blocks
+## part 4: User is able to record both the removal and addition of blocks
 1. after placing the structure template on the ground, press `E`
 2. check the `record block removal` and `record block addition`
 3. press `ESC` to exit and start building the desired structure.
@@ -60,4 +60,14 @@ StructureTemplate module allows creating the structure that can be used multiple
 **verify:** you won't see another structure template item in the list<br/>
 7. press `Esc` to exit.<br/>
 
+## part 6: User can modify the region box-shaped
+1. create a new word with `StructureTemplate` mod enabled.
+2. Press `f1` to open the command prompt.
+3. Type give `structuretemplateitem` in the command prompt.,br/>
+**verify:** user can see the template in the item list.<br/>
+4. Click right to place the template on the ground.
+5. press E pointing at `origin`.
+**verify:** you can see option `edit region box-shaped`
+6. press it to make changes in the size of the region.
+7. press `esc` to exit.
 
