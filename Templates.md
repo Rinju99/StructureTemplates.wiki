@@ -43,11 +43,21 @@ StructureTemplate module allows creating the structure that can be used multiple
 2. check the `record block removal` and `record block addition`
 3. press `ESC` to exit and start building the desired structure.
 4. remove unintended blocks.
-5. press `E` once you are done creating the template.
+5. once you get the desired structure, press `E` point at `origin`.
 6. copy the script and save it to the prefab
 7. go back to the game and choose `create structure spawner` <br/>
 **Verify:** you will see a white template in your item list.<br/>
 8. The template will have the final version of the created structure.
 
+## part 4: User only gets only one structure template item
+1. create a new word with `StructureTemplate` mod enabled.
+2. Press `f1` to open the command prompt.
+3. Type give `structuretemplateitem` in the command prompt.
+4. User will receive a template <br/>
+**verify:** user receives a white rectangle tool with a bold **T**.<br/>
+5. Click right to place the template on the ground.
+6. Player only gets on structure template item. <br/>
+**verify:** you won't see another structure template item in the list<br/>
+7. press `Esc` to exit.<br/>
 
 
