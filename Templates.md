@@ -27,7 +27,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 <br/><br/>
 
 ## part 2: User is able to spawn the Structure Template
-1. First, Complete part 2. <br/>
+1. First, Complete the part 1. <br/>
 2. Click `E` pointing at the origin. <br/>
 3. Disable `Record block addition`. <br/>
 4. Click on `Create Structure Spawner` which will spawn the structure.<br/>
@@ -36,7 +36,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 **Verify:** a whole structure will form by just one right click.
 
 ## part 3: User is able to record both the removal and addition of blocks
-1. After setting up, press `E`
+1. press `E` pointing at the `origin`, after finish setting up
 2. check the `record block removal` and `record block addition`
 3. press `ESC` to exit and start building the desired structure.
 4. remove unintended blocks.
@@ -49,7 +49,7 @@ StructureTemplate module allows creating the structure that can be used multiple
 ## part 4: User gets only one structure template item at a time
 1. create a new word with `StructureTemplate` mod enabled.
 2. Press `f1` to open the command prompt.
-3. Type give `structuretemplateitem` in the command prompt.
+3. Type gives `structuretemplateitem` in the command prompt.
 4. User will receive a template <br/>
 **verify:** user receives a white rectangle tool with a bold **T**.<br/>
 5. Click right to place the template on the ground.
@@ -58,25 +58,17 @@ StructureTemplate module allows creating the structure that can be used multiple
 7. press `Esc` to exit.<br/>
 
 ## part 5: User can modify the region box-shaped
-1. create a new word with `StructureTemplate` mod enabled.
-2. Press `f1` to open the command prompt.
-3. Type give `structuretemplateitem` in the command prompt.<br/>
-**verify:** user can see the template in the item list.<br/>
-4. Click right to place the template on the ground.
-5. press E pointing at `origin`.
+1. Finish the set up first.
+2. press `E` pointing at `origin`.<br/>
 **verify:** you can see option `edit region box-shaped`
-6. press it to make changes in the size of the region.
-7. press `esc` to exit.
+3. select it to and make changes in the size of the region.
+4. press `esc` to exit.
 
 ## part 6: User is able to get structure template item from the menu
-1. create a new word with `StructureTemplate` mod enabled.
-2. Press `f1` to open the command prompt.
-3. Type give `structuretemplateitem` in the command prompt.<br/>
-**verify:** user can see the template in the item list.<br/>
-4. Click right to place the template on the ground.
-5. press E pointing at `origin`.
-**verify:** you can see option `Create structure template item`
-6. click on it
+1. Finish the set up first
+2. press `E` pointing at `origin`.<br/>
+**verify:** you can see option `Create structure template item`<br/>
+3. click on it
 **verify:** user can see template on the item list.
-7. press `Esc` to exit.
+4. press `Esc` to exit.
 
