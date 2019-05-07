@@ -49,14 +49,14 @@ StructureTemplate module allows creating the structure that can be used multiple
 **Verify:** you will see a white template in your item list.<br/>
 8. The template will have the final version of the created structure.
 
-## part 4: User only gets only one structure template item
+## part 5: User gets only one structure template item at a time
 1. create a new word with `StructureTemplate` mod enabled.
 2. Press `f1` to open the command prompt.
 3. Type give `structuretemplateitem` in the command prompt.
 4. User will receive a template <br/>
 **verify:** user receives a white rectangle tool with a bold **T**.<br/>
 5. Click right to place the template on the ground.
-6. Player only gets on structure template item. <br/>
+6. Player only gets one structure template item. <br/>
 **verify:** you won't see another structure template item in the list<br/>
 7. press `Esc` to exit.<br/>
 
