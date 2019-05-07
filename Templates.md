@@ -63,11 +63,23 @@ StructureTemplate module allows creating the structure that can be used multiple
 ## part 6: User can modify the region box-shaped
 1. create a new word with `StructureTemplate` mod enabled.
 2. Press `f1` to open the command prompt.
-3. Type give `structuretemplateitem` in the command prompt.,br/>
+3. Type give `structuretemplateitem` in the command prompt.<br/>
 **verify:** user can see the template in the item list.<br/>
 4. Click right to place the template on the ground.
 5. press E pointing at `origin`.
 **verify:** you can see option `edit region box-shaped`
 6. press it to make changes in the size of the region.
 7. press `esc` to exit.
+
+## part 7: User is able to get structure template item from the menu
+1. create a new word with `StructureTemplate` mod enabled.
+2. Press `f1` to open the command prompt.
+3. Type give `structuretemplateitem` in the command prompt.<br/>
+**verify:** user can see the template in the item list.<br/>
+4. Click right to place the template on the ground.
+5. press E pointing at `origin`.
+**verify:** you can see option `Create structure template item`
+6. click on it
+**verify:** user can see template on the item list.
+7. press `Esc` to exit.
 
